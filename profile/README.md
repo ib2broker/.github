@@ -4,7 +4,7 @@
 
 - **For IBs:** compare CPA, per-lot rebates, revenue share, hybrid deals and creator sponsorships side by side, in one format. Free for IBs. Your contact details are shared only with a broker you applied to, when they unlock you.
 - **For brokers:** list your IB program and reach verified IB partners who applied to your program.
-- Web app: [app.ib2broker.com](https://app.ib2broker.com). Android and iPhone apps are coming soon.
+- Web app: [app.ib2broker.com](https://app.ib2broker.com). Android app: [Google Play](https://play.google.com/store/apps/details?id=com.ib2broker.app). The iPhone app is coming soon.
 
 ## Learn more
 - [What is IB2broker?](https://ib2broker.com/blog/what-is-ib2broker)
